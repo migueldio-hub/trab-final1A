@@ -1,0 +1,16 @@
+body {background-color: rgb(187, 174, 102);
+}
+h1 {color: wheat;
+    font-size: 150%;
+    border-color: aqua;
+    border-width: 6px;
+    border-style: double;
+}
+h1 { margin-left: 25%;
+     padding-right: 20%;
+    }
+h2 {font-size: 200%;
+    color:rgb(255, 3, 3)}
+h3 {font-size: 150%;
+    color: rgb(91, 36, 192);
+}
